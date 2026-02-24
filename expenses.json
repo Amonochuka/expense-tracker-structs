@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "Swimming",
+    "Amount": 200,
+    "Category": "OUtdoors"
+  },
+  {
+    "Name": "Dancing",
+    "Amount": 100,
+    "Category": "Outdoors"
+  }
+]
